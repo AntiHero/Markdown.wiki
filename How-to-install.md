@@ -1,0 +1,1 @@
+Here is some info that explains how you as a user can install **Game of Life** on your local machine
