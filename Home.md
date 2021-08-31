@@ -1,1 +1,1 @@
-Welcome to the Markdown wiki!
+**This is Game of Life docs!**
