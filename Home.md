@@ -1,3 +1,5 @@
+![](https://www.logolynx.com/images/logolynx/3e/3e43d6c32f3d4794360f80758a124e89.jpeg)
+
 **This is Game of Life docs!**
 
 Here you can read about all Game of Life Project features and abilities!
