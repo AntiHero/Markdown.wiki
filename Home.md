@@ -3,3 +3,5 @@
 **This is Game of Life docs!**
 
 Here you can read about all Game of Life Project features and abilities!
+
+[How to install](https://github.com/AntiHero/Markdown/wiki/How-to-install)
