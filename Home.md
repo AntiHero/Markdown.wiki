@@ -1,8 +1,9 @@
+# This is Game of Life docs!
+
 <div align="center">
-  <img src="https://www.logolynx.com/images/logolynx/3e/3e43d6c32f3d4794360f80758a124e89.jpeg" width="650px" height="500px" />
+  <img src="https://www.logolynx.com/images/logolynx/3e/3e43d6c32f3d4794360f80758a124e89.jpeg" width="450px" height="400px" />
 </div>
 
-# This is Game of Life docs!
 
 Here you can read about all Game of Life Project features and abilities!
 
