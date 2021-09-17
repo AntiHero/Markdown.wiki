@@ -1,4 +1,4 @@
-<img src="https://www.logolynx.com/images/logolynx/3e/3e43d6c32f3d4794360f80758a124e89.jpeg" width="600px" height="500px" />
+<img src="https://www.logolynx.com/images/logolynx/3e/3e43d6c32f3d4794360f80758a124e89.jpeg" width="650px" height="500px" align="center" />
 
 # This is Game of Life docs!
 
